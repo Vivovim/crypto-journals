@@ -1,4 +1,4 @@
-Setup your mysql server for: CBC-252 bit encryption
+Setup your mysql server for: CBC-256 bit encryption
 
 change username and password in: crypto-journal.
 
